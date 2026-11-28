@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+    --font-sans: "IBM Plex Sans", system-ui, -apple-system, sans-serif;
+    --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #f8fafc;
+    color: #0f172a;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Custom precision range slider */
+input[type="range"].precision-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 2px;
+  background: #e2e8f0;
+  outline: none;
+}
+
+input[type="range"].precision-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  background: #0f172a;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 1px #94a3b8;
+  cursor: pointer;
+  transition: background-color 150ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+input[type="range"].precision-slider::-webkit-slider-thumb:hover {
+  background: #2563eb;
+}
+
+input[type="range"].precision-slider::-moz-range-thumb {
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+  background: #0f172a;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 1px #94a3b8;
+  cursor: pointer;
+}
+
+@page {
+  size: A4;
+  margin: 18mm 18mm 20mm 18mm;
+  @top-left { content: none; }
+  @top-center { content: none; }
+  @top-right {
+    content: var(--print-date, "28 November 2026");
+    font-family: "IBM Plex Sans", system-ui, sans-serif;
+    font-size: 9pt;
+    color: #64748b;
+  }
+  @bottom-left { content: none; }
+  @bottom-center {
+    content: counter(page);
+    font-family: "IBM Plex Sans", system-ui, sans-serif;
+    font-size: 9pt;
+    color: #64748b;
+  }
+  @bottom-right { content: none; }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-full {
+    max-width: 100% !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+  }
+  .print-only-bar {
+    display: flex !important;
+  }
+  canvas {
+    max-width: 100% !important;
+    height: auto !important;
+  }
+}

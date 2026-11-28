@@ -1,0 +1,8 @@
+{
+  "name": "AnisoGel: Magnetic Anisotropic Hydrogel Simulation",
+  "description": "Interactive physics and cellular contact-guidance simulation for magnetically aligned SPION nanocomposite hydrogels in nerve and cardiac tissue engineering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
