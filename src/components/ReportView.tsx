@@ -281,6 +281,8 @@ For this simulator to move beyond a coursework demonstration and serve researche
     \\item \\textbf{Printable Wet-Lab Batch Recipe Card:} Export a step-by-step benchtop mixing sheet (exact mg of SPIONs, GelMA mass, LAP volume, coil current, and light exposure time) for any chosen target modulus $E_{\\parallel}$ and order $S$.
 \\end{enumerate}
 
+\\paragraph{Adapting This Visualization for Immediate Lab Use.} Beyond this assignment, the same three-layer simulation framework can be customized around your group's immediate experimental next step---whether that means calibrating the solver directly against your measured nanoparticle sizes, GelMA rheology, or confocal images, or modeling a specific scaffold geometry before benchtop synthesis. If an interactive browser tool like this would be useful as a practical asset for your lab or upcoming student cohorts, I would be glad to tailor and calibrate it to your target experimental system.
+
 \\begin{thebibliography}{9}
 \\bibitem{rose2017}
 J.~C.~Rose et al., \\lq\\lq Nerve Growth Evaluated in Multiphasic Anisotropic Hydrogels Formed by Magnetically Aligned Rod-Shaped Microgels,'' \\textit{Nano Letters}, vol.~17, no.~6, pp.~3782--3791, 2017.
@@ -442,6 +444,8 @@ Nanoscale anisotropy turned out to be an information-encoding problem: thermal m
 3. **405 nm Optical Cure-Depth Coupling:** Model Beer–Lambert light attenuation versus magnetite loading $\\phi$ [7].
 4. **Multi-Week MMP Degradation & $T_2^*$ MRI Tracking:** Extend 72 h migration to 4–8 week proteolysis and ferritin clearance [4, 6].
 5. **Printable Wet-Lab Batch Recipe Card:** Export exact mg/mL mixing recipes and coil currents for a target modulus.
+
+**Adapting This Visualization for Immediate Lab Use:** Beyond this assignment, the same three-layer simulation framework can be customized around your group's immediate experimental next step—whether that means calibrating the solver directly against your measured nanoparticle sizes, GelMA rheology, or confocal images, or modeling a specific scaffold geometry before benchtop synthesis. If an interactive browser tool like this would be useful as a practical asset for your lab or upcoming student cohorts, I would be glad to tailor and calibrate it to your target experimental system.
 
 ## 8. References
 1. Rose, J. C. et al. *Nano Letters* 17, 3782–3791 (2017).
@@ -1113,6 +1117,21 @@ Nanoscale anisotropy turned out to be an information-encoding problem: thermal m
                   current, and exposure time) tailored to any target stiffness E∥ and order S.
                 </li>
               </ol>
+
+              <div className="mt-4 border border-slate-200 bg-slate-50 p-4">
+                <p className="text-xs leading-relaxed text-slate-700">
+                  <strong className="text-slate-900">
+                    Adapting This Visualization for Immediate Lab Use:
+                  </strong>{' '}
+                  Beyond this assignment, the same three-layer simulation framework can be customized
+                  around your group&apos;s immediate experimental next step—whether that means
+                  calibrating the solver directly against your measured nanoparticle sizes, GelMA
+                  rheology, or confocal images, or modeling a specific scaffold geometry before
+                  benchtop synthesis. If an interactive browser tool like this would be useful as a
+                  practical asset for your lab or upcoming student cohorts, I would be glad to
+                  tailor and calibrate it to your target experimental system.
+                </p>
+              </div>
             </section>
 
             <section>
