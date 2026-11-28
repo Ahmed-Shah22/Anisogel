@@ -1,7 +1,7 @@
 # AnisoGel: Magnetically Aligned Anisotropic SPION–GelMA Hydrogel Simulator
 
 > **Try It Yourself (Live Interactive Simulation):**  
-> [Launch AnisoGel Simulator](https://ais-pre-32u6nn5fa6wr5es6tmohg5-833012451639.asia-southeast1.run.app/?B=85&phi=1.5&eta=18&angle=0&tissue=nerve)
+> [Launch AnisoGel Simulator](https://ahmed-shah22.github.io/Anisogel/?B=85&phi=1.5&eta=18&angle=0&tissue=nerve)
 
 An open-source computational design tool and physics-calibrated simulation exploring how 15 nm superparamagnetic iron oxide nanoparticles (SPIONs, Fe₃O₄) magnetically aligned inside gelatin methacryloyl (GelMA) hydrogels restore directional cellular bridging across peripheral nerve and cardiac myocardial defects.
 

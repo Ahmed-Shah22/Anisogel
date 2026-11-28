@@ -36,12 +36,12 @@ export const ReportView: React.FC<ReportViewProps> = ({
   const [studentName, setStudentName] = useState('Ahmed');
   const [instructorName, setInstructorName] = useState('Dr. Muneeza Atta Rehman');
   const [courseTitle, setCourseTitle] = useState('Nanotechnology in Biomedical Sciences (20 Marks)');
-  const [repoUrl, setRepoUrl] = useState('https://github.com/username/anisogel-biomed-sim');
+  const [repoUrl, setRepoUrl] = useState('https://github.com/Ahmed-Shah22/Anisogel');
   const [liveSimBaseUrl, setLiveSimBaseUrl] = useState(() => {
     if (typeof window !== 'undefined' && !window.location.hostname.startsWith('ais-dev-')) {
       return `${window.location.origin}${window.location.pathname}`.replace(/\/+$/, '');
     }
-    return 'https://ais-pre-32u6nn5fa6wr5es6tmohg5-833012451639.asia-southeast1.run.app';
+    return 'https://ahmed-shah22.github.io/Anisogel';
   });
   const [copied, setCopied] = useState(false);
   const [exportingFigs, setExportingFigs] = useState(false);
